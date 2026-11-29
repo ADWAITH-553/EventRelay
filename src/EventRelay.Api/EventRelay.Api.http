@@ -1,0 +1,6 @@
+@EventRelay.Api_HostAddress = http://localhost:5261
+
+GET {{EventRelay.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
