@@ -4,6 +4,7 @@
     <Project Path="src/EventRelay.Application/EventRelay.Application.csproj" />
     <Project Path="src/EventRelay.Domain/EventRelay.Domain.csproj" />
     <Project Path="src/EventRelay.Infrastructure/EventRelay.Infrastructure.csproj" />
+    <Project Path="src/EventRelay.Migrations/EventRelay.Migrations.csproj" />
     <Project Path="src/EventRelay.Worker/EventRelay.Worker.csproj" />
   </Folder>
   <Folder Name="/tests/">
